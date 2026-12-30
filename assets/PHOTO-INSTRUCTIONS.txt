@@ -1,0 +1,2 @@
+Place your own portrait photo here and name it profile-photo.jpg.
+The website will display the photo automatically. Until then, the M monogram placeholder remains visible.
